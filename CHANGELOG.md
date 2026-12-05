@@ -2,6 +2,17 @@ CHANGELOG
 =========
 
 
+4.0.16 (2026-12-05)
+-------------------
+
+**General changes**:
+
+* Updated validation translations (2 added).
+
+
+All changes: [4.0.15...4.0.16](https://github.com/flarum-lang/japanese/compare/4.0.15...4.0.16).
+
+
 4.0.15 (2026-11-28)
 -------------------
 
