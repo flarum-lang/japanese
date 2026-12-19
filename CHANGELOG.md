@@ -2,6 +2,17 @@ CHANGELOG
 =========
 
 
+4.0.17 (2026-12-19)
+-------------------
+
+**Added support for new extensions**:
+
+* [`fof/secure-https`](https://github.com/FriendsOfFlarum/secure-https) (100% complete)
+
+
+All changes: [4.0.16...4.0.17](https://github.com/flarum-lang/japanese/compare/4.0.16...4.0.17).
+
+
 4.0.16 (2026-12-05)
 -------------------
 
